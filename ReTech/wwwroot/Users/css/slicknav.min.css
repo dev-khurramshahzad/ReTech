@@ -1,0 +1,77 @@
+/* Modified SlickNav CSS with black background */
+.slicknav_btn, .slicknav_nav .slicknav_item {
+    cursor: pointer;
+}
+
+.slicknav_menu, .slicknav_menu * {
+    box-sizing: border-box;
+}
+
+.slicknav_btn {
+    position: relative;
+    display: block;
+    vertical-align: middle;
+    float: right;
+    padding: .438em .625em;
+    line-height: 1.125em;
+    margin: 5px 5px 6px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 4px;
+    text-shadow: 0 1px 1px rgba(255,255,255,.75);
+}
+
+.slicknav_menu {
+    *zoom: 1;
+    font-size: 16px;
+    background: #000; /* Changed to black */
+    padding: 5px;
+}
+
+    .slicknav_menu .slicknav_icon-bar {
+        background-color: #fff;
+        display: block;
+        width: 1.125em;
+        height: .125em;
+        border-radius: 1px;
+        box-shadow: 0 1px 0 rgba(0,0,0,.25);
+    }
+
+.slicknav_nav {
+    clear: both;
+    color: #fff; /* white text on black bg */
+    margin: 0;
+    font-size: .875em;
+    list-style: none;
+    overflow: hidden;
+    padding: 0;
+}
+
+    .slicknav_nav ul {
+        margin: 0 0 0 20px;
+    }
+
+    .slicknav_nav .slicknav_row,
+    .slicknav_nav a {
+        display: block;
+        padding: 5px 10px;
+        margin: 2px 5px;
+        text-decoration: none;
+        color: #fff;
+        border-radius: 6px;
+    }
+
+        .slicknav_nav .slicknav_row:hover,
+        .slicknav_nav a:hover {
+            background: #444;
+            color: #fff;
+        }
+
+.slicknav_brand {
+    float: left;
+    color: #f669f6;
+    font-size: 18px;
+    line-height: 30px;
+    padding: 7px 12px;
+    height: 44px;
+}

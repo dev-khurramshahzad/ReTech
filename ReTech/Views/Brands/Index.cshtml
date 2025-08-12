@@ -1,0 +1,47 @@
+﻿@model IEnumerable<ReTech.Models.Brand>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h1>Index</h1>
+
+<p>
+    
+    <a asp-action="Create" style="float:right" class="btn btn-primary">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.BrandImage)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.BrandName)
+            </th>
+           
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+                <td>
+                    <img src="~/DataFiles/@item.BrandImage" style="width:90px" />
+
+                </td>
+                
+            <td>
+                @Html.DisplayFor(modelItem => item.BrandName)
+            </td>
+           
+            <td>
+                <a calss="btn btn-sm btn-warning" asp-action="Edit" asp-route-id="@item.BrandId">Edit</a> 
+                    <a calss="btn btn-sm btn-success" asp-action="Details" asp-route-id="@item.BrandId">Details</a>
+                    <a calss="btn btn-sm btn-danger" asp-action="Delete" asp-route-id="@item.BrandId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
